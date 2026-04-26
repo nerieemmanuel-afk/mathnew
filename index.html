@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Van Mathew | Portfolio</title>
+
+<style>
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2ff, #f4f6fb);
+  color:#2b2b2b;
+  line-height:1.6;
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background: linear-gradient(90deg, #6c63ff, #8b5cf6);
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+nav h2 {
+  color:white;
+}
+
+nav ul {
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+
+nav ul li a {
+  text-decoration:none;
+  color:white;
+  font-weight:500;
+}
+
+section {
+  padding:60px 20px;
+  text-align:center;
+}
+
+.hero {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.hero img {
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  border:5px solid #8b5cf6;
+  margin-bottom:20px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+  object-fit: cover;
+}
+
+.hero h1 {
+  font-size:34px;
+  color:#4c1d95;
+}
+
+.hero p {
+  color:#6b7280;
+  margin-bottom:15px;
+}
+
+.btn {
+  padding:12px 20px;
+  border-radius:10px;
+  border:none;
+  cursor:pointer;
+  background: linear-gradient(90deg, #6c63ff, #8b5cf6);
+  color:white;
+  font-weight:bold;
+  box-shadow:0 5px 10px rgba(108,99,255,0.3);
+}
+
+.btn:hover {
+  transform:scale(1.05);
+  transition:0.3s;
+}
+
+.social-buttons {
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:15px;
+}
+
+.social {
+  text-decoration:none;
+  padding:12px 18px;
+  border-radius:10px;
+  font-weight:500;
+  color:white;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.fb {background:#1877f2;}
+.ig {background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);}
+
+.social:hover {
+  opacity:0.85;
+  transform:scale(1.05);
+  transition:0.3s;
+}
+
+.card {
+  background:white;
+  margin:15px auto;
+  padding:20px;
+  border-radius:15px;
+  max-width:500px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  border-left:6px solid #8b5cf6;
+  transition:0.3s;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+}
+
+h2.section-title {
+  font-size:28px;
+  margin-bottom:20px;
+  color:#6c63ff;
+}
+
+.tools span {
+  display:inline-block;
+  margin:5px;
+  padding:10px 15px;
+  border-radius:10px;
+  background: linear-gradient(90deg, #eef2ff, #ffffff);
+  border:1px solid #ddd;
+  font-weight:500;
+}
+
+footer {
+  text-align:center;
+  padding:20px;
+  color:white;
+  background: linear-gradient(90deg, #6c63ff, #8b5cf6);
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Van Mathew</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <img src="https://img.sanishtech.com/u/c8272922c8afef954832ec5c89936893.jpeg" alt="Profile">
+
+  <h1>Van Mathew</h1>
+  <p>Aspiring Web Developer</p>
+
+  <button class="btn" onclick="downloadCV()">Download CV</button>
+
+  <div class="social-buttons">
+    <a href="https://www.facebook.com/share/187S1dcSoZ/" target="_blank" class="social fb">Facebook</a>
+    <a href="https://www.instagram.com/_theyluvsvn?igsh=M3RyMms4YnQxNHlz" target="_blank" class="social ig">Instagram</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <p>
+      Hello, I'm Van Mathew. I have experience in creating websites, but I believe my knowledge is still developing. I continue to learn and improve my skills in web development to become more confident and capable.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="card">Frontend: HTML, CSS</div>
+  <div class="card">Backend: Python, Java, MySQL</div>
+
+  <h2 class="section-title">Tools</h2>
+  <div class="tools">
+    <span>Git</span>
+    <span>GitHub</span>
+    <span>VS Code</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript (learning)</span>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="card">Present: PHINMA Araullo University</div>
+  <div class="card">Senior High School: Good Samaritan Colleges</div>
+  <div class="card">Junior High School: Good Samaritan Colleges</div>
+</section>
+
+<footer>
+  © 2026 Van Mathew | All Rights Reserved
+</footer>
+
+<script>
+function downloadCV(){
+  window.open("https://canva.link/mw33ss164ea23ns", "_blank");
+}
+</script>
+
+</body>
+</html>
